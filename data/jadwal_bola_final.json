@@ -888,39 +888,39 @@
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/3dgy24s32p56l29s66imputcy.png",
     "match_date": "2026-12-17",
     "match_time": "06:00",
-    "status": "Live 45'",
+    "status": "FT",
     "home_team": "CD Mineros Potosi",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/default.png",
     "home_score": 1,
     "away_team": "ABB",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/default.png",
-    "away_score": 1
+    "away_score": 4
   },
   {
     "league_name": "Kolombia - Primera A",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/6kby8rq1p01fg5ds38ckkrcs5.png",
     "match_date": "2026-12-17",
     "match_time": "07:30",
-    "status": "Jadwal",
+    "status": "FT",
     "home_team": "Bucaramanga",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/2zzvy4VTLwmfOyiB7zvW9.png",
-    "home_score": 0,
+    "home_score": 1,
     "away_team": "Santa Fe",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/NSsT-gvCKoWPBAHWwQOKO.png",
-    "away_score": 0
+    "away_score": 3
   },
   {
     "league_name": "Honduras - Liga Nacional",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/56ftnqeq3x3j77uone8qm5ow6.png",
     "match_date": "2026-12-17",
     "match_time": "09:00",
-    "status": "Jadwal",
+    "status": "FT",
     "home_team": "CD Marathon",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/pR7BKgDNAlFk02CrD5joc.png",
-    "home_score": 0,
+    "home_score": 1,
     "away_team": "CD Olimpia",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/ZFwDKP_eUXlEe97rmTVdR.png",
-    "away_score": 0
+    "away_score": 1
   },
   {
     "league_name": "Kosta Rika - Primera Division",
