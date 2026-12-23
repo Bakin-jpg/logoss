@@ -485,7 +485,7 @@
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/1nbm5i9a0403zzvltn17lxinc.png",
     "match_date": "2026-12-23",
     "match_time": "03:45",
-    "status": "Live 90'",
+    "status": "FT",
     "home_team": "Sporting CP",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/0kdOpU-I5oBF-d1aBr7fd.png",
     "home_score": 3,
@@ -498,13 +498,13 @@
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/5trdr3jf42i20zj1hnkvcytr6.png",
     "match_date": "2026-12-23",
     "match_time": "09:00",
-    "status": "Jadwal",
+    "status": "FT",
     "home_team": "CF America",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/GUvfegS86LOE3dagZqUKq.png",
-    "home_score": 0,
+    "home_score": 3,
     "away_team": "Monterrey",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/hj367yCmVlrMQPuHYKqbJ.png",
-    "away_score": 0
+    "away_score": 3
   },
   {
     "league_name": "Indonesia - Super League",
