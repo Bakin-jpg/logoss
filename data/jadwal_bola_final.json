@@ -1,39 +1,26 @@
 [
   {
-    "league_name": "Australia - A-League Women",
-    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/u5ieemi69z72c3bgczyy68lo.png",
-    "match_date": "2026-12-31",
-    "match_time": "12:15",
-    "status": "Live 30'",
-    "home_team": "Central Coast Mariners",
-    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/HFGmtB8axPUr2-8N2ZwvI.png",
-    "home_score": 0,
-    "away_team": "Melbourne City FC",
-    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/haxgJDsa1nDMigAey-bqJ.png",
-    "away_score": 0
-  },
-  {
     "league_name": "Australia - A-League Men",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/u5ieemi69z72c3bgczyy68lo.png",
     "match_date": "2026-12-31",
     "match_time": "15:00",
-    "status": "Jadwal",
+    "status": "FT",
     "home_team": "Central Coast Mariners",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/nAC0KoyzDiD_DUCuYAkpK.png",
-    "home_score": 0,
+    "home_score": 2,
     "away_team": "Melbourne City FC",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/CKAsoCDJb6kUAKQePJ_no.png",
-    "away_score": 0
+    "away_score": 5
   },
   {
     "league_name": "Portugal - Taca de Portugal",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/1nbm5i9a0403zzvltn17lxinc.png",
     "match_date": "2026-12-31",
     "match_time": "18:00",
-    "status": "Jadwal",
+    "status": "FT",
     "home_team": "Felgueiras 1932",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/Sjuiz_HoGfAuZL_jSmcg9.png",
-    "home_score": 0,
+    "home_score": 2,
     "away_team": "Estrela da Amadora",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/wK47cbspSKL7O4M0KIAWZ.png",
     "away_score": 0
@@ -43,49 +30,49 @@
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/1uzblzx1s42jn6zk6hivjzby8.png",
     "match_date": "2026-12-31",
     "match_time": "18:15",
-    "status": "Jadwal",
+    "status": "FT",
     "home_team": "Al Karkh",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/itsF2kyFa2TxqVM6FGvGS.png",
-    "home_score": 0,
+    "home_score": 1,
     "away_team": "Zakho",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/w-lPM253jTXUydO6vCt9J.png",
-    "away_score": 0
+    "away_score": 2
   },
   {
     "league_name": "Irak - Premier League",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/1uzblzx1s42jn6zk6hivjzby8.png",
     "match_date": "2026-12-31",
     "match_time": "18:15",
-    "status": "Jadwal",
+    "status": "FT",
     "home_team": "Duhok",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/ZoC_4Bu0cCo2IFw4nHgCc.png",
-    "home_score": 0,
+    "home_score": 1,
     "away_team": "Al Kahrabaa",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/e-I_szIeuvt_2auFy5xL9.png",
-    "away_score": 0
+    "away_score": 1
   },
   {
     "league_name": "Inggris Raya - Premier League",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/26ilvvgth36hmq6lgq8cy5cb5.png",
     "match_date": "2026-12-31",
     "match_time": "19:30",
-    "status": "Jadwal",
+    "status": "Live 76'",
     "home_team": "Airbus",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/C1F_nocNTkzTuhHXYpUZy.png",
     "home_score": 0,
     "away_team": "Connah's Quay Nomads",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/u5bpVSnDGMrJZ9SMBJ4Jm.png",
-    "away_score": 0
+    "away_score": 3
   },
   {
     "league_name": "Inggris Raya - Premier League",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/26ilvvgth36hmq6lgq8cy5cb5.png",
     "match_date": "2026-12-31",
     "match_time": "19:30",
-    "status": "Jadwal",
+    "status": "Live 75'",
     "home_team": "UWIC FC",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/rbHSqVV9u6023S6y8D7oD.png",
-    "home_score": 0,
+    "home_score": 2,
     "away_team": "Barry Town",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/HNZKVGNw6bw2c9wi7mSsl.png",
     "away_score": 0
@@ -95,20 +82,20 @@
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/26ilvvgth36hmq6lgq8cy5cb5.png",
     "match_date": "2026-12-31",
     "match_time": "19:30",
-    "status": "Jadwal",
+    "status": "Live 78'",
     "home_team": "TNS",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/ozbfGupeqiA1KCRcf7uNR.png",
-    "home_score": 0,
+    "home_score": 4,
     "away_team": "Holywell Town",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/2B5rTGQBDcWp2JN28q6A6.png",
-    "away_score": 0
+    "away_score": 1
   },
   {
     "league_name": "Mesir - Cup",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/42vt7mha0thcwd0ihw3p29x5i.png",
     "match_date": "2026-12-31",
     "match_time": "20:00",
-    "status": "Jadwal",
+    "status": "Live 48'",
     "home_team": "Pyramids FC",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/JTf73VVwEf8AlNOdmNtN5.png",
     "home_score": 0,
@@ -121,7 +108,7 @@
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/42vt7mha0thcwd0ihw3p29x5i.png",
     "match_date": "2026-12-31",
     "match_time": "20:00",
-    "status": "Jadwal",
+    "status": "Live 50'",
     "home_team": "Zamalek SC",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/l22L9qjeS-jOBuS_QnBv5.png",
     "home_score": 0,
@@ -130,27 +117,14 @@
     "away_score": 0
   },
   {
-    "league_name": "Tanzania - Premier League",
-    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/3rramsla3ovuhxks28wq1kirb.png",
-    "match_date": "2026-12-31",
-    "match_time": "20:00",
-    "status": "Jadwal",
-    "home_team": "Coastal Union",
-    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/j953Mk9qz9lUvrvj0PoCe.png",
-    "home_score": 0,
-    "away_team": "Mbeya City",
-    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/LZFyD77BQusGsMSr0xag3.png",
-    "away_score": 0
-  },
-  {
     "league_name": "Arab Saudi - Saudi Pro League",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/competition/badge/medium/PFEqNpIGatXJ9_h3_vn6x.png",
     "match_date": "2026-12-31",
     "match_time": "20:10",
-    "status": "Jadwal",
+    "status": "Live 45'",
     "home_team": "Al-Ettifaq",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/uA2inOzfvm_Plu1FmsC1o.png",
-    "home_score": 0,
+    "home_score": 1,
     "away_team": "Al-Fayha",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/RMFlWbfYHStXNf2R3SdGx.png",
     "away_score": 0
@@ -160,20 +134,20 @@
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/3rramsla3ovuhxks28wq1kirb.png",
     "match_date": "2026-12-31",
     "match_time": "20:15",
-    "status": "Jadwal",
+    "status": "Live 45'",
     "home_team": "Polisi Tanzania FC",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/fja1uPUqrepwTcP_yxZNn.png",
     "home_score": 0,
     "away_team": "Simba SC",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/wup70m8O635ZdWH7ktH92.png",
-    "away_score": 0
+    "away_score": 1
   },
   {
     "league_name": "Irak - Premier League",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/1uzblzx1s42jn6zk6hivjzby8.png",
     "match_date": "2026-12-31",
     "match_time": "20:30",
-    "status": "Jadwal",
+    "status": "Live 37'",
     "home_team": "Al-Gharraf",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/default.png",
     "home_score": 0,
@@ -286,19 +260,6 @@
     "away_score": 0
   },
   {
-    "league_name": "Hong Kong DAK Tiongkok - 1. Division",
-    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/5mqvtybzlyttafefvps14mvt3.png",
-    "match_date": "2027-01-01",
-    "match_time": "14:00",
-    "status": "Jadwal",
-    "home_team": "North District",
-    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/dHSeHX-LuPCdyDdQpEzeC.png",
-    "home_score": 0,
-    "away_team": "Eastern Sports Club",
-    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/default.png",
-    "away_score": 0
-  },
-  {
     "league_name": "Australia - A-League Men",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/u5ieemi69z72c3bgczyy68lo.png",
     "match_date": "2027-01-01",
@@ -356,24 +317,24 @@
     "match_date": "2027-01-01",
     "match_time": "20:00",
     "status": "Jadwal",
-    "home_team": "Al Sadaqa",
-    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/oDe1s7iDTMwTAB7khqbfQ.png",
-    "home_score": 0,
-    "away_team": "Al Jadida",
-    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/default.png",
-    "away_score": 0
-  },
-  {
-    "league_name": "Libya - Premier League",
-    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/u42u510tspw3jy1ihkb3mdx9.png",
-    "match_date": "2027-01-01",
-    "match_time": "20:00",
-    "status": "Jadwal",
     "home_team": "Al-Akhdar",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/default.png",
     "home_score": 0,
     "away_team": "Al Ta'awon SC",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/OWT3-7TmPph73UHrRBC8b.png",
+    "away_score": 0
+  },
+  {
+    "league_name": "Tanzania - Premier League",
+    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/3rramsla3ovuhxks28wq1kirb.png",
+    "match_date": "2027-01-01",
+    "match_time": "20:00",
+    "status": "Jadwal",
+    "home_team": "Coastal Union",
+    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/j953Mk9qz9lUvrvj0PoCe.png",
+    "home_score": 0,
+    "away_team": "Mbeya City",
+    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/LZFyD77BQusGsMSr0xag3.png",
     "away_score": 0
   },
   {
@@ -3744,19 +3705,6 @@
     "away_score": 0
   },
   {
-    "league_name": "Brasil - Pernambucano",
-    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/2vufyvpoxd9lfl9f6vpp7tz6y.png",
-    "match_date": "2027-01-03",
-    "match_time": "05:00",
-    "status": "Jadwal",
-    "home_team": "Ibis SC",
-    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/tyJV4qhn6YWkiChIhjf_h.png",
-    "home_score": 0,
-    "away_team": "Maguary",
-    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/-YY1TXb8WCs_nh5QnFqzA.png",
-    "away_score": 0
-  },
-  {
     "league_name": "Australia - A-League Men",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/u5ieemi69z72c3bgczyy68lo.png",
     "match_date": "2027-01-03",
@@ -4264,6 +4212,19 @@
     "away_score": 0
   },
   {
+    "league_name": "Brasil - Paranaense",
+    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/2vufyvpoxd9lfl9f6vpp7tz6y.png",
+    "match_date": "2027-01-03",
+    "match_time": "21:00",
+    "status": "Jadwal",
+    "home_team": "Sao Joseense",
+    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/zDkLkhBE1Cl3mqvajx-Mr.png",
+    "home_score": 0,
+    "away_team": "FC Cascavel",
+    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/zwYVW7dzHnv_0HVbvqKpS.png",
+    "away_score": 0
+  },
+  {
     "league_name": "India - Super League",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/pu2isxryiewd7pvejah6oqex.png",
     "match_date": "2027-01-03",
@@ -4586,19 +4547,6 @@
     "home_score": 0,
     "away_team": "PWD Bamenda",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/tt_ZmHEIeoIkTQAgMGUtN.png",
-    "away_score": 0
-  },
-  {
-    "league_name": "Portugal - Liga 3",
-    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/1nbm5i9a0403zzvltn17lxinc.png",
-    "match_date": "2027-01-03",
-    "match_time": "22:00",
-    "status": "Jadwal",
-    "home_team": "Leca",
-    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/KTsCmScIpqa1sqdC27IAO.png",
-    "home_score": 0,
-    "away_team": "Trofense",
-    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/0t6eWRkzaLz_XRDfYsMHM.png",
     "away_score": 0
   },
   {
@@ -5304,6 +5252,19 @@
     "away_score": 0
   },
   {
+    "league_name": "Portugal - Liga 3",
+    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/1nbm5i9a0403zzvltn17lxinc.png",
+    "match_date": "2027-01-04",
+    "match_time": "01:00",
+    "status": "Jadwal",
+    "home_team": "Leca",
+    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/KTsCmScIpqa1sqdC27IAO.png",
+    "home_score": 0,
+    "away_team": "Trofense",
+    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/0t6eWRkzaLz_XRDfYsMHM.png",
+    "away_score": 0
+  },
+  {
     "league_name": "Portugal - Taca de Portugal",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/1nbm5i9a0403zzvltn17lxinc.png",
     "match_date": "2027-01-04",
@@ -5327,6 +5288,19 @@
     "home_score": 0,
     "away_team": "CR Belouizdad",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/8vldgq3nu5tcnv2xyq01pfru7.png",
+    "away_score": 0
+  },
+  {
+    "league_name": "Brasil - Paranaense",
+    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/2vufyvpoxd9lfl9f6vpp7tz6y.png",
+    "match_date": "2027-01-04",
+    "match_time": "02:00",
+    "status": "Jadwal",
+    "home_team": "Parana Clube",
+    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/exLIVipEQWKarrU5jfwW3.png",
+    "home_score": 0,
+    "away_team": "Paranavai",
+    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/HkqiqwKhImpQrZbcrLBaw.png",
     "away_score": 0
   },
   {
@@ -5408,16 +5382,81 @@
     "away_score": 0
   },
   {
-    "league_name": "Brasil - Mineiro",
+    "league_name": "Brasil - Pernambucano",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/2vufyvpoxd9lfl9f6vpp7tz6y.png",
     "match_date": "2027-01-04",
     "match_time": "03:00",
     "status": "Jadwal",
-    "home_team": "North Esporte Clube",
+    "home_team": "Retro FC",
+    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/AcSp9C2yvEdcmBPBt4Qhr.png",
+    "home_score": 0,
+    "away_team": "Vitoria das Tabocas",
+    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/fWPanPnpZZV10WU_k7xKz.png",
+    "away_score": 0
+  },
+  {
+    "league_name": "Jamaika - Premier League",
+    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/gimxu1vjwoa2xrecyd9gtyoc.png",
+    "match_date": "2027-01-04",
+    "match_time": "03:00",
+    "status": "Jadwal",
+    "home_team": "Chapelton",
+    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/GBFNlOCcOLRmHR5H0aArM.png",
+    "home_score": 0,
+    "away_team": "Humble Lions",
+    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/CzBS3cxAYeeTspgWMEXbO.png",
+    "away_score": 0
+  },
+  {
+    "league_name": "Jamaika - Premier League",
+    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/gimxu1vjwoa2xrecyd9gtyoc.png",
+    "match_date": "2027-01-04",
+    "match_time": "03:00",
+    "status": "Jadwal",
+    "home_team": "Molynes United",
+    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/Dvcy5-1uzXE0oqY6q9MEJ.png",
+    "home_score": 0,
+    "away_team": "Dunbeholden",
+    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/MG-gQeq6lTxDMPPY1t_RS.png",
+    "away_score": 0
+  },
+  {
+    "league_name": "Jamaika - Premier League",
+    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/gimxu1vjwoa2xrecyd9gtyoc.png",
+    "match_date": "2027-01-04",
+    "match_time": "03:00",
+    "status": "Jadwal",
+    "home_team": "Mount Pleasant",
+    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/cjA8_dMsdlfufKpWj8HXH.png",
+    "home_score": 0,
+    "away_team": "Arnett Gardens",
+    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/qk7LIDzvnjXZr7EUt1y9D.png",
+    "away_score": 0
+  },
+  {
+    "league_name": "Jamaika - Premier League",
+    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/gimxu1vjwoa2xrecyd9gtyoc.png",
+    "match_date": "2027-01-04",
+    "match_time": "03:00",
+    "status": "Jadwal",
+    "home_team": "Racing United",
+    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/EQr7no7z0xVZbQXQg6ep4.png",
+    "home_score": 0,
+    "away_team": "Tivoli Gardens",
+    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/K0Ke7DYiDzPlua6UQ20o8.png",
+    "away_score": 0
+  },
+  {
+    "league_name": "Jamaika - Premier League",
+    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/gimxu1vjwoa2xrecyd9gtyoc.png",
+    "match_date": "2027-01-04",
+    "match_time": "03:00",
+    "status": "Jadwal",
+    "home_team": "Tru-Juice",
     "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/default.png",
     "home_score": 0,
-    "away_team": "Uniao Recreativa dos Trabalhadores",
-    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/HHh3C2Z8m155cqtgn_5EQ.png",
+    "away_team": "Waterhouse FC",
+    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/PfUgcZptDeLFP1TK5bjOq.png",
     "away_score": 0
   },
   {
@@ -5499,6 +5538,19 @@
     "away_score": 0
   },
   {
+    "league_name": "Brasil - Mineiro",
+    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/2vufyvpoxd9lfl9f6vpp7tz6y.png",
+    "match_date": "2027-01-04",
+    "match_time": "05:00",
+    "status": "Jadwal",
+    "home_team": "North Esporte Clube",
+    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/default.png",
+    "home_score": 0,
+    "away_team": "Uniao Recreativa dos Trabalhadores",
+    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/HHh3C2Z8m155cqtgn_5EQ.png",
+    "away_score": 0
+  },
+  {
     "league_name": "Kosta Rika - Primera Division",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/48emauy3fucokp86skcs5alh8.png",
     "match_date": "2027-01-04",
@@ -5512,94 +5564,16 @@
     "away_score": 0
   },
   {
-    "league_name": "Brasil - Paranaense",
-    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/2vufyvpoxd9lfl9f6vpp7tz6y.png",
-    "match_date": "2027-01-04",
-    "match_time": "06:00",
-    "status": "Jadwal",
-    "home_team": "Athletico Paranaense",
-    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/_ysbFRFCUhzqu30gXfxQY.png",
-    "home_score": 0,
-    "away_team": "Azuriz",
-    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/W6yBeerzLGWmR13y2xjVU.png",
-    "away_score": 0
-  },
-  {
-    "league_name": "Brasil - Paranaense",
-    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/2vufyvpoxd9lfl9f6vpp7tz6y.png",
-    "match_date": "2027-01-04",
-    "match_time": "06:00",
-    "status": "Jadwal",
-    "home_team": "Coritiba",
-    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/CjvjVzo_bErCISisheEl9.png",
-    "home_score": 0,
-    "away_team": "Cianorte",
-    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/qXKPWOlkSpMavQd4DK8-x.png",
-    "away_score": 0
-  },
-  {
-    "league_name": "Brasil - Paranaense",
-    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/2vufyvpoxd9lfl9f6vpp7tz6y.png",
-    "match_date": "2027-01-04",
-    "match_time": "06:00",
-    "status": "Jadwal",
-    "home_team": "Foz do Iguacu",
-    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/R8PRttS9jsLGoqd2VmmG3.png",
-    "home_score": 0,
-    "away_team": "Londrina EC",
-    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/OI6_WqhSPLNFQlEsD5Uov.png",
-    "away_score": 0
-  },
-  {
-    "league_name": "Brasil - Paranaense",
-    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/2vufyvpoxd9lfl9f6vpp7tz6y.png",
-    "match_date": "2027-01-04",
-    "match_time": "06:00",
-    "status": "Jadwal",
-    "home_team": "Operario Ferroviario",
-    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/aSOQX0aLzVKBYPuwAVTnx.png",
-    "home_score": 0,
-    "away_team": "Maringa FC",
-    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/default.png",
-    "away_score": 0
-  },
-  {
-    "league_name": "Brasil - Paranaense",
-    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/2vufyvpoxd9lfl9f6vpp7tz6y.png",
-    "match_date": "2027-01-04",
-    "match_time": "06:00",
-    "status": "Jadwal",
-    "home_team": "Parana Clube",
-    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/exLIVipEQWKarrU5jfwW3.png",
-    "home_score": 0,
-    "away_team": "Paranavai",
-    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/HkqiqwKhImpQrZbcrLBaw.png",
-    "away_score": 0
-  },
-  {
-    "league_name": "Brasil - Paranaense",
-    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/2vufyvpoxd9lfl9f6vpp7tz6y.png",
-    "match_date": "2027-01-04",
-    "match_time": "06:00",
-    "status": "Jadwal",
-    "home_team": "Sao Joseense",
-    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/zDkLkhBE1Cl3mqvajx-Mr.png",
-    "home_score": 0,
-    "away_team": "FC Cascavel",
-    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/zwYVW7dzHnv_0HVbvqKpS.png",
-    "away_score": 0
-  },
-  {
     "league_name": "Brasil - Pernambucano",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/2vufyvpoxd9lfl9f6vpp7tz6y.png",
     "match_date": "2027-01-04",
     "match_time": "06:30",
     "status": "Jadwal",
-    "home_team": "Retro FC",
-    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/AcSp9C2yvEdcmBPBt4Qhr.png",
+    "home_team": "Ibis SC",
+    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/tyJV4qhn6YWkiChIhjf_h.png",
     "home_score": 0,
-    "away_team": "Vitoria das Tabocas",
-    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/fWPanPnpZZV10WU_k7xKz.png",
+    "away_team": "Maguary",
+    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/-YY1TXb8WCs_nh5QnFqzA.png",
     "away_score": 0
   },
   {
@@ -6094,6 +6068,45 @@
     "home_score": 0,
     "away_team": "Paredes",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/RE1ZovezkANUGPOocdsSh.png",
+    "away_score": 0
+  },
+  {
+    "league_name": "Jamaika - Premier League",
+    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/gimxu1vjwoa2xrecyd9gtyoc.png",
+    "match_date": "2027-01-05",
+    "match_time": "05:05",
+    "status": "Jadwal",
+    "home_team": "Treasure Beach",
+    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/CGn12GhxVY7JVxMN5kXpo.png",
+    "home_score": 0,
+    "away_team": "Portmore United",
+    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/5N2n_Lxg3j__eQBWqGQqc.png",
+    "away_score": 0
+  },
+  {
+    "league_name": "Brasil - Paranaense",
+    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/2vufyvpoxd9lfl9f6vpp7tz6y.png",
+    "match_date": "2027-01-05",
+    "match_time": "06:00",
+    "status": "Jadwal",
+    "home_team": "Coritiba",
+    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/CjvjVzo_bErCISisheEl9.png",
+    "home_score": 0,
+    "away_team": "Cianorte",
+    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/qXKPWOlkSpMavQd4DK8-x.png",
+    "away_score": 0
+  },
+  {
+    "league_name": "Jamaika - Premier League",
+    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/gimxu1vjwoa2xrecyd9gtyoc.png",
+    "match_date": "2027-01-05",
+    "match_time": "08:00",
+    "status": "Jadwal",
+    "home_team": "Montego Bay United FC",
+    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/foaAxfhkr9Ak9rZoO19IJ.png",
+    "home_score": 0,
+    "away_team": "Cavalier SC",
+    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/DXpJCzJzMLjC9OLTa3ots.png",
     "away_score": 0
   },
   {
@@ -6721,6 +6734,19 @@
     "away_score": 0
   },
   {
+    "league_name": "Brasil - Paranaense",
+    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/2vufyvpoxd9lfl9f6vpp7tz6y.png",
+    "match_date": "2027-01-06",
+    "match_time": "06:00",
+    "status": "Jadwal",
+    "home_team": "Athletico Paranaense",
+    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/_ysbFRFCUhzqu30gXfxQY.png",
+    "home_score": 0,
+    "away_team": "Azuriz",
+    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/W6yBeerzLGWmR13y2xjVU.png",
+    "away_score": 0
+  },
+  {
     "league_name": "Brasil - Cearense",
     "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/2vufyvpoxd9lfl9f6vpp7tz6y.png",
     "match_date": "2027-01-06",
@@ -6731,6 +6757,19 @@
     "home_score": 0,
     "away_team": "Ceara",
     "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/qQPlwGDEUGizviErNFRJw.png",
+    "away_score": 0
+  },
+  {
+    "league_name": "Australia - A-League Women",
+    "league_logo": "https://cdn.sportfeeds.io/sdl/images/flags/areas/75/u5ieemi69z72c3bgczyy68lo.png",
+    "match_date": "2027-01-06",
+    "match_time": "13:30",
+    "status": "Jadwal",
+    "home_team": "Melbourne City FC",
+    "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/haxgJDsa1nDMigAey-bqJ.png",
+    "home_score": 0,
+    "away_team": "Western Sydney Wanderers FC",
+    "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/loj22mimups3h7xbyfjtwsi9.png",
     "away_score": 0
   }
 ]
